@@ -1,4 +1,12 @@
-# AnthropicSans-CJK-Extension
+> [!CAUTION]
+> 
+> This fork repository is to archive *Anthropic Sans CJK Extension* (https://github.com/Euphrosina/AnthropicSans-CJK-Extension), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typefaces.
+>
+> 此派生仓库旨在归档 Anthropic Sans CJK Extension (https://github.com/Euphrosina/MoSans); 该字体存在争议于试图使用开源许可协议但其字形盗用自商业字体。
+>
+> Original readme text below. / 以下是原介绍文本。
+>
+> # AnthropicSans-CJK-Extension
 
 > 一句话说完：给 Anthropic Sans 悄悄补上中文和繁体中文，后来日文假名与韩文音节也拎着小包袱住进来了；西文的骨架原样留住，字一排一排乖乖坐好。
 
